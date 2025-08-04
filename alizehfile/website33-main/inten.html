@@ -1,0 +1,148 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="style.css" />
+
+   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      
+    } 
+    *
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+    }
+  
+    .background {
+      background: url('slinnn.jpg') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      color: rgb(0, 0, 0);
+      position: relative;
+    }
+
+    .background::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4); /* Optional overlay */
+      z-index: 1;
+    }
+
+    .text-container {
+      position: relative;
+      z-index: 2;
+      animation: fadeZoom 2s ease-out forwards;
+      opacity: 0;
+      transform: scale(0.8);
+    }
+
+    .text-container h1 {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+      color: #000000;
+    }
+
+    .text-container p {
+      font-size: 1.5rem;
+      font-style: italic;
+    }
+
+    @keyframes fadeZoom {
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+<script>
+  function handleClick(el) {
+    el.classList.add("clicked");
+    setTimeout(() => {
+      el.classList.remove("clicked");
+    }, 400); // same as animation duration
+  }
+</script>
+
+<body>
+
+  <div class="background">
+    <div class="text-container">
+      <h1>Mindfulintention</h1>
+      <p>Be Kind To Your Mind.</p>
+    </div>
+  </div>
+
+</style>
+</head>
+<body>
+
+    
+
+
+  <nav class="navbar">
+    <div class="logo">Mindfulintentions</div>
+    <ul class="nav-links">
+      <li><a href="inten.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+   <!-- Parallax Section -->
+  <div class="parallax"></div>
+
+  <!-- Content Section -->
+<!-- ...your previous content stays the same... -->
+
+<!-- Content Section -->
+<div class="content">
+  <h1>"When intention becomes the compass, even silence leads to purpose."</h1>
+  <p>"Mind Full Intentions" is a journey toward conscious living — where every action, every thought, <br> and every decision is driven by clarity and purpose. It’s about being present, staying grounded, <br> and choosing growth over comfort. When your mind is full of clear intentions, distractions <br> fade and your true potential begins to shine.</p>
+  
+  <img src="yogaaaa.jpg" style="height:400px; width:400px;">
+
+  <!-- 👇 NEW FLEXBOX SECTION STARTS HERE 👇 -->
+ <div class="heal-section">
+  <h2>Heal Yourself</h2>
+  <div class="flex-container">
+    <a href="meditation.html" class="box-link"><div class="box">Meditation</div></a>
+    <a href="yoga.html" class="box-link"><div class="box">Yoga</div></a>
+    <a href="breathing.html" class="box-link"><div class="box">Breathing</div></a>
+  </div>
+</div>
+
+    </div>
+  </div>
+  <!-- 👆 NEW FLEXBOX SECTION ENDS HERE 👆 -->
+</div>
+    
+    
+
+  <!-- Another Parallax Section -->
+  <div class="parallax second"></div>
+
+  <!-- Footer or More Content -->
+  <div class="content">
+    <h2>More Content</h2>
+    <p>You can add more sections like this as needed.</p>
+  </div>
+  
+
+</body>
+</html>
+
+</body>
+</html>
